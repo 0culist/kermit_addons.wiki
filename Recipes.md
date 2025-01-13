@@ -7,5 +7,5 @@
 
 ---
 ### Blazing Powercell
-![Blazing Powercell recipe](url)
+![Blazing Powercell recipe](https://github.com/0culist/kermit_addons/blob/main/wiki-images/blazing_powercell.png)
 
